@@ -181,8 +181,6 @@ Short, but the warning stays.
 save-tokens/
 ├── SKILL.md      # The skill itself (the only file agents need)
 ├── README.md     # This file
-├── TESTING.md    # Test prompts and how to measure savings
-├── CHANGELOG.md  # Version history
 └── LICENSE       # MIT
 ```
 
