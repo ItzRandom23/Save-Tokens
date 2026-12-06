@@ -102,7 +102,6 @@ This skill removes filler text only. Code is never touched.
 | Pure code response           | ~0%                           | Nothing to remove                     |
 | Agentic sessions             | Varies                        | Gains come from fewer reads and diffs |
 
-These are rough estimates, not benchmarks. See [TESTING.md](TESTING.md) to measure your own numbers.
 
 **Overhead:** the skill's description is always in context. The full body (roughly 900 words) loads only when the skill triggers.
 
